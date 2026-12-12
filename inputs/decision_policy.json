@@ -1,0 +1,56 @@
+{
+  "track": "65M5c35_10O_25V",
+  "class_order": [
+    "cargo_transit",
+    "tanker_transit",
+    "sanctions_tanker",
+    "at_anchor",
+    "rendezvous_wait",
+    "drifting_breakdown",
+    "trawling",
+    "longlining",
+    "purse_seining",
+    "research_survey",
+    "mpa_fishing",
+    "unlicensed_fishing",
+    "fuel_transfer",
+    "catch_transshipment",
+    "rescue_assist",
+    "gps_spoofing",
+    "identity_swap",
+    "going_dark"
+  ],
+  "decision_weights": {
+    "cargo_transit": 0.9310521847584073,
+    "tanker_transit": 1.0867604080957263,
+    "sanctions_tanker": 1.0867604080957263,
+    "at_anchor": 0.7117744136389115,
+    "rendezvous_wait": 1.4566664210724356,
+    "drifting_breakdown": 1.0867604080957263,
+    "trawling": 0.5950972427202654,
+    "longlining": 1.0182425485739262,
+    "purse_seining": 0.7784300437912193,
+    "research_survey": 1.331934572664576,
+    "mpa_fishing": 1.0867604080957263,
+    "unlicensed_fishing": 1.2178832986024797,
+    "fuel_transfer": 0.65082639082581,
+    "catch_transshipment": 0.7117744136389115,
+    "rescue_assist": 2.2790098095635423,
+    "gps_spoofing": 1.0867604080957263,
+    "identity_swap": 1.0867604080957263,
+    "going_dark": 0.7784300437912193
+  },
+  "raw_classes": [
+    "purse_seining",
+    "at_anchor",
+    "rendezvous_wait",
+    "drifting_breakdown",
+    "fuel_transfer"
+  ],
+  "rule_order_last_wins": [
+    "fuel_transfer",
+    "catch_transshipment",
+    "gps_spoofing",
+    "identity_swap"
+  ]
+}

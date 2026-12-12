@@ -1,0 +1,15 @@
+{
+  "public_macro_f1_user_report": 0.4085,
+  "rank_user_report": 34,
+  "winning_csv_sha256": "fa1f7906a8256eb7fbfda46ab338c4bc5fc2058684cb09920dee8f4e48abb9dc",
+  "file_name": "submission_65M5c35_10O_25V_20261212.csv",
+  "source": "User update12Dec2026; active submission/quota are user-reported, not live-verified.",
+  "blend": "geo(geo(ResS2_M5,CatS2_M5_pure;0.65,0.35),Ours_03933,old_Vishwajeet;0.65,0.10,0.25)",
+  "global_geometric_exponents_ignoring_intermediate_rounding": {
+    "ResS2_M5": 0.4225,
+    "CatS2_M5_pure": 0.2275,
+    "Ours_03933": 0.1,
+    "old_Vishwajeet": 0.25
+  },
+  "expansion_status_at_inventory": "run_m5_expand_stage1.py process29064 observed active; expanded outputs not part of this winner."
+}
